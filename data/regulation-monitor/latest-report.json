@@ -1,26 +1,44 @@
 {
   "schema_version": 1,
-  "run_at": "2026-11-30T08:49:28.656305+00:00",
+  "run_at": "2026-12-01T16:24:01.138259+00:00",
   "status": "review_required",
   "source_count": 10,
   "baseline_count": 0,
-  "changed_count": 1,
-  "error_count": 2,
+  "changed_count": 2,
+  "error_count": 0,
   "pdf_source_count": 2,
   "changes": [
+    {
+      "id": "br-lcp-214-2025",
+      "country": "BR",
+      "title": "补充法第214/2025号",
+      "topic": "CBS、IBS与选择性税",
+      "url": "https://legis.senado.leg.br/norma/40180341",
+      "detected_at": "2026-12-01T16:24:01.138259+00:00",
+      "old_sha256": "8d6800e0a9cdf5b881e8233e7deedf9b5666323939d3ba1cff9a6aa8ec1ec890",
+      "new_sha256": "0b421b44ce820d8a1e37ac9c815187538d4842227e2177c79bb612b9e338e6b9",
+      "old_length": 70840,
+      "new_length": 70840,
+      "length_delta": 0,
+      "diff_excerpt": "",
+      "parser": "html",
+      "page_count": null,
+      "needs_ocr": false,
+      "review_status": "pending"
+    },
     {
       "id": "br-lcp-227-2026",
       "country": "BR",
       "title": "补充法第227/2026号",
       "topic": "IBS管理与税改实施",
       "url": "https://legis.senado.leg.br/norma/42042119",
-      "detected_at": "2026-11-30T08:49:28.656305+00:00",
-      "old_sha256": "9b1ccea47a6f86f692787a392fd37e0b247c4ef636285e502e3f70db2591b4bc",
-      "new_sha256": "a288abe1634a1701c3efd6bafb7999fffbcf59d39fd2a363df7017649bc48772",
+      "detected_at": "2026-12-01T16:24:01.138259+00:00",
+      "old_sha256": "a288abe1634a1701c3efd6bafb7999fffbcf59d39fd2a363df7017649bc48772",
+      "new_sha256": "3ec7d3a60ac310fb28f2293c6e5f6b0a2cf912f1b70cd0752135bee4171ca865",
       "old_length": 21888,
       "new_length": 21888,
       "length_delta": 0,
-      "diff_excerpt": "--- previous +++ observed @@ -399,27 +399,6 @@  182.  Classificação  Temática -Organização -do -Estado -/ -Fiscalização -e -Controle -/ -Controle -Externo -Organização -do -Estado -/ -Organização -Federativa -Economia -e -Desenvolvimento -/ -Tributos  Administração  Pública  / @@ -429,6 +408,27 @@  Administração  Pública  Direta +Economia +e +Desenvolvimento +/ +Tributos +Organização +do +Estado +/ +Organização +Federativa +Organização +do +Estado +/ +Fiscalização +e +Controle +/ +Controle +Externo  Indexação  Clique  para",
+      "diff_excerpt": "--- previous +++ observed @@ -399,6 +399,16 @@  182.  Classificação  Temática +Organização +do +Estado +/ +Fiscalização +e +Controle +/ +Controle +Externo  Administração  Pública  / @@ -419,16 +429,6 @@  /  Organização  Federativa -Organização -do -Estado -/ -Fiscalização -e -Controle -/ -Controle -Externo  Indexação  Clique  para",
       "parser": "html",
       "page_count": null,
       "needs_ocr": false,
@@ -28,29 +46,15 @@
     }
   ],
   "baselines": [],
-  "errors": [
-    {
-      "id": "br-ec-132-2023",
-      "title": "宪法修正案第132/2023号",
-      "url": "https://legis.senado.leg.br/norma/37959796/publicacao/37963893",
-      "detail": "IncompleteRead: IncompleteRead(229376 bytes read)"
-    },
-    {
-      "id": "br-receita-orientacoes-2026",
-      "title": "巴西税务局2026年税改指引",
-      "url": "https://www.gov.br/receitafederal/pt-br/acesso-a-informacao/acoes-e-programas/programas-e-atividades/reforma-tributaria-do-consumo/orientacoes-2026",
-      "detail": "URLError: <urlopen error [Errno 104] Connection reset by peer>"
-    }
-  ],
+  "errors": [],
   "results": [
     {
       "id": "br-ec-132-2023",
-      "outcome": "error",
-      "detail": "IncompleteRead: IncompleteRead(229376 bytes read)"
+      "outcome": "unchanged"
     },
     {
       "id": "br-lcp-214-2025",
-      "outcome": "unchanged"
+      "outcome": "changed"
     },
     {
       "id": "br-lcp-227-2026",
@@ -74,8 +78,7 @@
     },
     {
       "id": "br-receita-orientacoes-2026",
-      "outcome": "error",
-      "detail": "URLError: <urlopen error [Errno 104] Connection reset by peer>"
+      "outcome": "unchanged"
     },
     {
       "id": "br-cgibs-res-6-2026",

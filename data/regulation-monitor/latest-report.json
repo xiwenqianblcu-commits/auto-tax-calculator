@@ -1,62 +1,26 @@
 {
   "schema_version": 1,
-  "run_at": "2026-12-05T08:12:43.797059+00:00",
+  "run_at": "2026-12-06T07:57:50.214254+00:00",
   "status": "review_required",
   "source_count": 10,
   "baseline_count": 0,
-  "changed_count": 3,
+  "changed_count": 1,
   "error_count": 0,
   "pdf_source_count": 2,
   "changes": [
-    {
-      "id": "br-lcp-214-2025",
-      "country": "BR",
-      "title": "补充法第214/2025号",
-      "topic": "CBS、IBS与选择性税",
-      "url": "https://legis.senado.leg.br/norma/40180341",
-      "detected_at": "2026-12-05T08:12:43.797059+00:00",
-      "old_sha256": "862d29c0bd32b17a5ebb3020f74132e2a6d2da4e0955452aff7b19a0dfb67cff",
-      "new_sha256": "8d6800e0a9cdf5b881e8233e7deedf9b5666323939d3ba1cff9a6aa8ec1ec890",
-      "old_length": 70840,
-      "new_length": 70840,
-      "length_delta": 0,
-      "diff_excerpt": "",
-      "parser": "html",
-      "page_count": null,
-      "needs_ocr": false,
-      "review_status": "pending"
-    },
     {
       "id": "br-lcp-227-2026",
       "country": "BR",
       "title": "补充法第227/2026号",
       "topic": "IBS管理与税改实施",
       "url": "https://legis.senado.leg.br/norma/42042119",
-      "detected_at": "2026-12-05T08:12:43.797059+00:00",
-      "old_sha256": "9b1ccea47a6f86f692787a392fd37e0b247c4ef636285e502e3f70db2591b4bc",
-      "new_sha256": "a288abe1634a1701c3efd6bafb7999fffbcf59d39fd2a363df7017649bc48772",
+      "detected_at": "2026-12-06T07:57:50.214254+00:00",
+      "old_sha256": "a288abe1634a1701c3efd6bafb7999fffbcf59d39fd2a363df7017649bc48772",
+      "new_sha256": "3ec7d3a60ac310fb28f2293c6e5f6b0a2cf912f1b70cd0752135bee4171ca865",
       "old_length": 21888,
       "new_length": 21888,
       "length_delta": 0,
-      "diff_excerpt": "--- previous +++ observed @@ -399,27 +399,6 @@  182.  Classificação  Temática -Organização -do -Estado -/ -Fiscalização -e -Controle -/ -Controle -Externo -Organização -do -Estado -/ -Organização -Federativa -Economia -e -Desenvolvimento -/ -Tributos  Administração  Pública  / @@ -429,6 +408,27 @@  Administração  Pública  Direta +Economia +e +Desenvolvimento +/ +Tributos +Organização +do +Estado +/ +Organização +Federativa +Organização +do +Estado +/ +Fiscalização +e +Controle +/ +Controle +Externo  Indexação  Clique  para",
-      "parser": "html",
-      "page_count": null,
-      "needs_ocr": false,
-      "review_status": "pending"
-    },
-    {
-      "id": "br-decreto-12955-2026",
-      "country": "BR",
-      "title": "第12,955/2026号法令",
-      "topic": "CBS实施细则",
-      "url": "https://legis.senado.leg.br/norma/43106091",
-      "detected_at": "2026-12-05T08:12:43.797059+00:00",
-      "old_sha256": "8bab371d7d6f5050567dca2326e4eb9afca513959b57ed2876e13a4ea341ff80",
-      "new_sha256": "3d0ebda1b47a3602c7671abd0779cd07fc20ad51c7ff65f7251e055542f55af9",
-      "old_length": 10426,
-      "new_length": 37081,
-      "length_delta": 26655,
-      "diff_excerpt": "--- previous +++ observed @@ -126,6 +126,35 @@  Ver  Diário  Oficial) +[ +Retificação +] +(Seq. +1) +[Diário +Oficial +da +União +- +Edição +Extra +de +02/12/2026 +- +nº +226-A] +(p. +6, +col. +2) +(Ver +texto +no +Sigen) +( +Ver +Diário +Oficial)  Publicação  de  Texto @@ -950,28 +979,3 @@  de  documentos  fiscais -eletrônicos -de -que -trata -a -alínea -\"b\" -do -inc. -VI -do -caput -do -art. -115. -Normas -alteradas -ou -referenciadas -Normas -referenciadas -ou -que -foram -alteradas",
+      "diff_excerpt": "--- previous +++ observed @@ -399,6 +399,16 @@  182.  Classificação  Temática +Organização +do +Estado +/ +Fiscalização +e +Controle +/ +Controle +Externo  Administração  Pública  / @@ -419,16 +429,6 @@  /  Organização  Federativa -Organização -do -Estado -/ -Fiscalização -e -Controle -/ -Controle -Externo  Indexação  Clique  para",
       "parser": "html",
       "page_count": null,
       "needs_ocr": false,
@@ -72,7 +36,7 @@
     },
     {
       "id": "br-lcp-214-2025",
-      "outcome": "changed"
+      "outcome": "unchanged"
     },
     {
       "id": "br-lcp-227-2026",
@@ -80,7 +44,7 @@
     },
     {
       "id": "br-decreto-12955-2026",
-      "outcome": "changed"
+      "outcome": "unchanged"
     },
     {
       "id": "br-lei-14902-2024",

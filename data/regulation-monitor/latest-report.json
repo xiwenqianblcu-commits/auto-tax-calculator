@@ -1,11 +1,11 @@
 {
   "schema_version": 1,
-  "run_at": "2026-12-06T07:57:50.214254+00:00",
+  "run_at": "2026-12-07T08:44:47.702271+00:00",
   "status": "review_required",
   "source_count": 10,
   "baseline_count": 0,
   "changed_count": 1,
-  "error_count": 0,
+  "error_count": 1,
   "pdf_source_count": 2,
   "changes": [
     {
@@ -14,13 +14,13 @@
       "title": "补充法第227/2026号",
       "topic": "IBS管理与税改实施",
       "url": "https://legis.senado.leg.br/norma/42042119",
-      "detected_at": "2026-12-06T07:57:50.214254+00:00",
-      "old_sha256": "a288abe1634a1701c3efd6bafb7999fffbcf59d39fd2a363df7017649bc48772",
-      "new_sha256": "3ec7d3a60ac310fb28f2293c6e5f6b0a2cf912f1b70cd0752135bee4171ca865",
+      "detected_at": "2026-12-07T08:44:47.702271+00:00",
+      "old_sha256": "3ec7d3a60ac310fb28f2293c6e5f6b0a2cf912f1b70cd0752135bee4171ca865",
+      "new_sha256": "a288abe1634a1701c3efd6bafb7999fffbcf59d39fd2a363df7017649bc48772",
       "old_length": 21888,
       "new_length": 21888,
       "length_delta": 0,
-      "diff_excerpt": "--- previous +++ observed @@ -399,6 +399,16 @@  182.  Classificação  Temática +Organização +do +Estado +/ +Fiscalização +e +Controle +/ +Controle +Externo  Administração  Pública  / @@ -419,16 +429,6 @@  /  Organização  Federativa -Organização -do -Estado -/ -Fiscalização -e -Controle -/ -Controle -Externo  Indexação  Clique  para",
+      "diff_excerpt": "--- previous +++ observed @@ -399,16 +399,6 @@  182.  Classificação  Temática -Organização -do -Estado -/ -Fiscalização -e -Controle -/ -Controle -Externo  Administração  Pública  / @@ -429,6 +419,16 @@  /  Organização  Federativa +Organização +do +Estado +/ +Fiscalização +e +Controle +/ +Controle +Externo  Indexação  Clique  para",
       "parser": "html",
       "page_count": null,
       "needs_ocr": false,
@@ -28,11 +28,19 @@
     }
   ],
   "baselines": [],
-  "errors": [],
+  "errors": [
+    {
+      "id": "br-ec-132-2023",
+      "title": "宪法修正案第132/2023号",
+      "url": "https://legis.senado.leg.br/norma/37959796/publicacao/37963893",
+      "detail": "IncompleteRead: IncompleteRead(229376 bytes read)"
+    }
+  ],
   "results": [
     {
       "id": "br-ec-132-2023",
-      "outcome": "unchanged"
+      "outcome": "error",
+      "detail": "IncompleteRead: IncompleteRead(229376 bytes read)"
     },
     {
       "id": "br-lcp-214-2025",

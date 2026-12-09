@@ -1,10 +1,10 @@
 {
   "schema_version": 1,
-  "run_at": "2026-12-08T11:06:38.965019+00:00",
+  "run_at": "2026-12-09T11:49:21.863340+00:00",
   "status": "review_required",
   "source_count": 10,
   "baseline_count": 0,
-  "changed_count": 2,
+  "changed_count": 1,
   "error_count": 1,
   "pdf_source_count": 2,
   "changes": [
@@ -14,31 +14,13 @@
       "title": "补充法第227/2026号",
       "topic": "IBS管理与税改实施",
       "url": "https://legis.senado.leg.br/norma/42042119",
-      "detected_at": "2026-12-08T11:06:38.965019+00:00",
-      "old_sha256": "a288abe1634a1701c3efd6bafb7999fffbcf59d39fd2a363df7017649bc48772",
-      "new_sha256": "6bdbc37b5a385726714be20c8dde2f34b6657793e1e20b533c2aa0f107775b3f",
+      "detected_at": "2026-12-09T11:49:21.863340+00:00",
+      "old_sha256": "6bdbc37b5a385726714be20c8dde2f34b6657793e1e20b533c2aa0f107775b3f",
+      "new_sha256": "0ce68b5b473317774b19c1a6bb72db22fc65a667eee64ac7c6d9f88026b7fc43",
       "old_length": 21888,
       "new_length": 21888,
       "length_delta": 0,
-      "diff_excerpt": "--- previous +++ observed @@ -399,6 +399,11 @@  182.  Classificação  Temática +Economia +e +Desenvolvimento +/ +Tributos  Administração  Pública  / @@ -408,11 +413,6 @@  Administração  Pública  Direta -Economia -e -Desenvolvimento -/ -Tributos  Organização  do  Estado",
-      "parser": "html",
-      "page_count": null,
-      "needs_ocr": false,
-      "review_status": "pending"
-    },
-    {
-      "id": "br-decreto-12955-2026",
-      "country": "BR",
-      "title": "第12,955/2026号法令",
-      "topic": "CBS实施细则",
-      "url": "https://legis.senado.leg.br/norma/43106091",
-      "detected_at": "2026-12-08T11:06:38.965019+00:00",
-      "old_sha256": "3d0ebda1b47a3602c7671abd0779cd07fc20ad51c7ff65f7251e055542f55af9",
-      "new_sha256": "72fa57bd9a99bcc99a53027f2fa6eaf6a1607c61503e5eb23f49b6664e795477",
-      "old_length": 37081,
-      "new_length": 37081,
-      "length_delta": 0,
-      "diff_excerpt": "--- previous +++ observed @@ -276,16 +276,16 @@  /  Tributos  / -Contribuição -Social +Administração +Tributária  Economia  e  Desenvolvimento  /  Tributos  / -Administração -Tributária +Contribuição +Social  Indexação  Clique  para",
+      "diff_excerpt": "--- previous +++ observed @@ -399,11 +399,6 @@  182.  Classificação  Temática -Economia -e -Desenvolvimento -/ -Tributos  Administração  Pública  / @@ -417,18 +412,23 @@  do  Estado  / -Organização -Federativa -Organização -do -Estado -/  Fiscalização  e  Controle  /  Controle  Externo +Organização +do +Estado +/ +Organização +Federativa +Economia +e +Desenvolvimento +/ +Tributos  Indexação  Clique  para",
       "parser": "html",
       "page_count": null,
       "needs_ocr": false,
@@ -70,7 +52,7 @@
     },
     {
       "id": "br-decreto-12955-2026",
-      "outcome": "changed"
+      "outcome": "unchanged"
     },
     {
       "id": "br-lei-14902-2024",

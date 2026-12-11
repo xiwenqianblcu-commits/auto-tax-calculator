@@ -1,11 +1,11 @@
 {
   "schema_version": 1,
-  "run_at": "2026-12-10T14:42:12.839699+00:00",
+  "run_at": "2026-12-11T15:32:29.633271+00:00",
   "status": "review_required",
   "source_count": 10,
   "baseline_count": 0,
-  "changed_count": 3,
-  "error_count": 0,
+  "changed_count": 1,
+  "error_count": 1,
   "pdf_source_count": 2,
   "changes": [
     {
@@ -14,9 +14,9 @@
       "title": "补充法第214/2025号",
       "topic": "CBS、IBS与选择性税",
       "url": "https://legis.senado.leg.br/norma/40180341",
-      "detected_at": "2026-12-10T14:42:12.839699+00:00",
-      "old_sha256": "8d6800e0a9cdf5b881e8233e7deedf9b5666323939d3ba1cff9a6aa8ec1ec890",
-      "new_sha256": "0b421b44ce820d8a1e37ac9c815187538d4842227e2177c79bb612b9e338e6b9",
+      "detected_at": "2026-12-11T15:32:29.633271+00:00",
+      "old_sha256": "0b421b44ce820d8a1e37ac9c815187538d4842227e2177c79bb612b9e338e6b9",
+      "new_sha256": "8d6800e0a9cdf5b881e8233e7deedf9b5666323939d3ba1cff9a6aa8ec1ec890",
       "old_length": 70840,
       "new_length": 70840,
       "length_delta": 0,
@@ -25,50 +25,22 @@
       "page_count": null,
       "needs_ocr": false,
       "review_status": "pending"
-    },
-    {
-      "id": "br-lcp-227-2026",
-      "country": "BR",
-      "title": "补充法第227/2026号",
-      "topic": "IBS管理与税改实施",
-      "url": "https://legis.senado.leg.br/norma/42042119",
-      "detected_at": "2026-12-10T14:42:12.839699+00:00",
-      "old_sha256": "0ce68b5b473317774b19c1a6bb72db22fc65a667eee64ac7c6d9f88026b7fc43",
-      "new_sha256": "be0b64422616adc73ba9d07ccb2d34565bcc48cfa0f2e7fb61e57a9ace9a4f07",
-      "old_length": 21888,
-      "new_length": 21888,
-      "length_delta": 0,
-      "diff_excerpt": "--- previous +++ observed @@ -399,6 +399,21 @@  182.  Classificação  Temática +Economia +e +Desenvolvimento +/ +Tributos +Organização +do +Estado +/ +Fiscalização +e +Controle +/ +Controle +Externo  Administração  Pública  / @@ -412,23 +427,8 @@  do  Estado  / -Fiscalização -e -Controle -/ -Controle -Externo -Organização -do -Estado -/  Organização  Federativa -Economia -e -Desenvolvimento -/ -Tributos  Indexação  Clique  para",
-      "parser": "html",
-      "page_count": null,
-      "needs_ocr": false,
-      "review_status": "pending"
-    },
-    {
-      "id": "br-decreto-12955-2026",
-      "country": "BR",
-      "title": "第12,955/2026号法令",
-      "topic": "CBS实施细则",
-      "url": "https://legis.senado.leg.br/norma/43106091",
-      "detected_at": "2026-12-10T14:42:12.839699+00:00",
-      "old_sha256": "72fa57bd9a99bcc99a53027f2fa6eaf6a1607c61503e5eb23f49b6664e795477",
-      "new_sha256": "3d0ebda1b47a3602c7671abd0779cd07fc20ad51c7ff65f7251e055542f55af9",
-      "old_length": 37081,
-      "new_length": 37081,
-      "length_delta": 0,
-      "diff_excerpt": "--- previous +++ observed @@ -276,16 +276,16 @@  /  Tributos  / -Administração -Tributária +Contribuição +Social  Economia  e  Desenvolvimento  /  Tributos  / -Contribuição -Social +Administração +Tributária  Indexação  Clique  para",
-      "parser": "html",
-      "page_count": null,
-      "needs_ocr": false,
-      "review_status": "pending"
     }
   ],
   "baselines": [],
-  "errors": [],
+  "errors": [
+    {
+      "id": "br-ec-132-2023",
+      "title": "宪法修正案第132/2023号",
+      "url": "https://legis.senado.leg.br/norma/37959796/publicacao/37963893",
+      "detail": "IncompleteRead: IncompleteRead(229376 bytes read)"
+    }
+  ],
   "results": [
     {
       "id": "br-ec-132-2023",
-      "outcome": "unchanged"
+      "outcome": "error",
+      "detail": "IncompleteRead: IncompleteRead(229376 bytes read)"
     },
     {
       "id": "br-lcp-214-2025",
@@ -76,11 +48,11 @@
     },
     {
       "id": "br-lcp-227-2026",
-      "outcome": "changed"
+      "outcome": "unchanged"
     },
     {
       "id": "br-decreto-12955-2026",
-      "outcome": "changed"
+      "outcome": "unchanged"
     },
     {
       "id": "br-lei-14902-2024",

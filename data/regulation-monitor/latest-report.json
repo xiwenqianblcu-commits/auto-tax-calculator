@@ -1,26 +1,44 @@
 {
   "schema_version": 1,
-  "run_at": "2026-12-24T06:32:01.443391+00:00",
+  "run_at": "2026-12-25T06:42:17.960347+00:00",
   "status": "review_required",
   "source_count": 10,
   "baseline_count": 0,
-  "changed_count": 1,
+  "changed_count": 2,
   "error_count": 0,
   "pdf_source_count": 2,
   "changes": [
     {
-      "id": "br-lcp-214-2025",
+      "id": "br-lcp-227-2026",
       "country": "BR",
-      "title": "补充法第214/2025号",
-      "topic": "CBS、IBS与选择性税",
-      "url": "https://legis.senado.leg.br/norma/40180341",
-      "detected_at": "2026-12-24T06:32:01.443391+00:00",
-      "old_sha256": "791405c717d25a7b66f385435273e63036653d2199466158531427b02becff77",
-      "new_sha256": "a0c57de58c5c07eee30a81a49a4cdd20a8e1cb48cf9ac7e5c1dad612065aade5",
-      "old_length": 74071,
-      "new_length": 74071,
+      "title": "补充法第227/2026号",
+      "topic": "IBS管理与税改实施",
+      "url": "https://legis.senado.leg.br/norma/42042119",
+      "detected_at": "2026-12-25T06:42:17.960347+00:00",
+      "old_sha256": "be0b64422616adc73ba9d07ccb2d34565bcc48cfa0f2e7fb61e57a9ace9a4f07",
+      "new_sha256": "29e92b967986eb6b8e2515bcac9cf1593e0c97d8a153fef2bdbe26868d3dffed",
+      "old_length": 21888,
+      "new_length": 21888,
       "length_delta": 0,
-      "diff_excerpt": "",
+      "diff_excerpt": "--- previous +++ observed @@ -399,21 +399,6 @@  182.  Classificação  Temática -Economia -e -Desenvolvimento -/ -Tributos -Organização -do -Estado -/ -Fiscalização -e -Controle -/ -Controle -Externo  Administração  Pública  / @@ -429,6 +414,21 @@  /  Organização  Federativa +Economia +e +Desenvolvimento +/ +Tributos +Organização +do +Estado +/ +Fiscalização +e +Controle +/ +Controle +Externo  Indexação  Clique  para",
+      "parser": "html",
+      "page_count": null,
+      "needs_ocr": false,
+      "review_status": "pending"
+    },
+    {
+      "id": "br-decreto-12955-2026",
+      "country": "BR",
+      "title": "第12,955/2026号法令",
+      "topic": "CBS实施细则",
+      "url": "https://legis.senado.leg.br/norma/43106091",
+      "detected_at": "2026-12-25T06:42:17.960347+00:00",
+      "old_sha256": "3d0ebda1b47a3602c7671abd0779cd07fc20ad51c7ff65f7251e055542f55af9",
+      "new_sha256": "72fa57bd9a99bcc99a53027f2fa6eaf6a1607c61503e5eb23f49b6664e795477",
+      "old_length": 37081,
+      "new_length": 37081,
+      "length_delta": 0,
+      "diff_excerpt": "--- previous +++ observed @@ -276,16 +276,16 @@  /  Tributos  / -Contribuição -Social +Administração +Tributária  Economia  e  Desenvolvimento  /  Tributos  / -Administração -Tributária +Contribuição +Social  Indexação  Clique  para",
       "parser": "html",
       "page_count": null,
       "needs_ocr": false,
@@ -36,15 +54,15 @@
     },
     {
       "id": "br-lcp-214-2025",
-      "outcome": "changed"
+      "outcome": "unchanged"
     },
     {
       "id": "br-lcp-227-2026",
-      "outcome": "unchanged"
+      "outcome": "changed"
     },
     {
       "id": "br-decreto-12955-2026",
-      "outcome": "unchanged"
+      "outcome": "changed"
     },
     {
       "id": "br-lei-14902-2024",

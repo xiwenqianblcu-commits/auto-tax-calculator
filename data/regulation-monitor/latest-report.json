@@ -1,11 +1,11 @@
 {
   "schema_version": 1,
-  "run_at": "2026-12-30T06:57:56.617080+00:00",
+  "run_at": "2026-12-31T07:01:10.976548+00:00",
   "status": "review_required",
   "source_count": 10,
   "baseline_count": 0,
   "changed_count": 1,
-  "error_count": 1,
+  "error_count": 0,
   "pdf_source_count": 2,
   "changes": [
     {
@@ -14,12 +14,12 @@
       "title": "补充法第214/2025号",
       "topic": "CBS、IBS与选择性税",
       "url": "https://legis.senado.leg.br/norma/40180341",
-      "detected_at": "2026-12-30T06:57:56.617080+00:00",
-      "old_sha256": "4f0b9c351844a13b168158b02db5617e876d2ef40dc6ce9fda14a01460c06386",
-      "new_sha256": "d32685dc90eea632d554e1334958e4c2195e78f662c29311e4ab3e8ed322b8ed",
-      "old_length": 74071,
-      "new_length": 95222,
-      "length_delta": 21151,
+      "detected_at": "2026-12-31T07:01:10.976548+00:00",
+      "old_sha256": "d32685dc90eea632d554e1334958e4c2195e78f662c29311e4ab3e8ed322b8ed",
+      "new_sha256": "0ccdc0d374933e0d65945cf46e9f2b90af988a2e4b415deaf12e4b0ddce45832",
+      "old_length": 95222,
+      "new_length": 96259,
+      "length_delta": 1037,
       "diff_excerpt": "",
       "parser": "html",
       "page_count": null,
@@ -28,14 +28,7 @@
     }
   ],
   "baselines": [],
-  "errors": [
-    {
-      "id": "br-cgibs-res-6-2026",
-      "title": "CGIBS第6/2026号决议",
-      "url": "https://www.cgibs.gov.br/upload/arquivos/202604/30084927-res-cgibs-n-6-30-abr-2026-regulamenta-o-ibs.pdf",
-      "detail": "PdfStreamError: Stream has ended unexpectedly"
-    }
-  ],
+  "errors": [],
   "results": [
     {
       "id": "br-ec-132-2023",
@@ -71,8 +64,7 @@
     },
     {
       "id": "br-cgibs-res-6-2026",
-      "outcome": "error",
-      "detail": "PdfStreamError: Stream has ended unexpectedly"
+      "outcome": "unchanged"
     },
     {
       "id": "br-decreto-12549-annex-2025",

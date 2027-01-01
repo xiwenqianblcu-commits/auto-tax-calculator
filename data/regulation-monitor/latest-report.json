@@ -1,10 +1,10 @@
 {
   "schema_version": 1,
-  "run_at": "2026-12-31T07:01:10.976548+00:00",
+  "run_at": "2027-01-01T07:26:07.189943+00:00",
   "status": "review_required",
   "source_count": 10,
   "baseline_count": 0,
-  "changed_count": 1,
+  "changed_count": 2,
   "error_count": 0,
   "pdf_source_count": 2,
   "changes": [
@@ -14,13 +14,31 @@
       "title": "补充法第214/2025号",
       "topic": "CBS、IBS与选择性税",
       "url": "https://legis.senado.leg.br/norma/40180341",
-      "detected_at": "2026-12-31T07:01:10.976548+00:00",
-      "old_sha256": "d32685dc90eea632d554e1334958e4c2195e78f662c29311e4ab3e8ed322b8ed",
-      "new_sha256": "0ccdc0d374933e0d65945cf46e9f2b90af988a2e4b415deaf12e4b0ddce45832",
-      "old_length": 95222,
+      "detected_at": "2027-01-01T07:26:07.189943+00:00",
+      "old_sha256": "0ccdc0d374933e0d65945cf46e9f2b90af988a2e4b415deaf12e4b0ddce45832",
+      "new_sha256": "5c36c7bae456422543572db0ededb705304d6334abf79b9809d7ddc09d06ad9f",
+      "old_length": 96259,
       "new_length": 96259,
-      "length_delta": 1037,
+      "length_delta": 0,
       "diff_excerpt": "",
+      "parser": "html",
+      "page_count": null,
+      "needs_ocr": false,
+      "review_status": "pending"
+    },
+    {
+      "id": "br-receita-orientacoes-2026",
+      "country": "BR",
+      "title": "巴西税务局2026年税改指引",
+      "topic": "CBS与IBS过渡期申报",
+      "url": "https://www.gov.br/receitafederal/pt-br/acesso-a-informacao/acoes-e-programas/programas-e-atividades/reforma-tributaria-do-consumo/orientacoes-2026",
+      "detected_at": "2027-01-01T07:26:07.189943+00:00",
+      "old_sha256": "06199d865480061689941faca2fe7599383f2d1175b3e12de6d6c1498ccd2a96",
+      "new_sha256": "20db56f5db077c47c4341eab618c07d5a4c47d0cc2cccaf44dea304ea08e2219",
+      "old_length": 3934,
+      "new_length": 3934,
+      "length_delta": 0,
+      "diff_excerpt": "--- previous +++ observed @@ -402,16 +402,16 @@  de  Renda  4 +Emitir +DAS +do +MEI +5  Consultar  dados  do  Cadastro  Único -5 -Emitir -DAS -do -MEI  6  Consultar  CPF",
       "parser": "html",
       "page_count": null,
       "needs_ocr": false,
@@ -60,7 +78,7 @@
     },
     {
       "id": "br-receita-orientacoes-2026",
-      "outcome": "unchanged"
+      "outcome": "changed"
     },
     {
       "id": "br-cgibs-res-6-2026",
